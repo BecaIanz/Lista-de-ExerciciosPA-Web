@@ -33,7 +33,7 @@ function App() {
   return (
     <>
      <div className='all'>
-        <div className='title'>Relógio</div>
+        <div className='title'>Relógio Digital</div>
         <div className='clock'>
           {hours.toString().padStart(2, '0')} : {minutes.toString().padStart(2, '0')} : {seconds.toString().padStart(2, '0')}
         </div>

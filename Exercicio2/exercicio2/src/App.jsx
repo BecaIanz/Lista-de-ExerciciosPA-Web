@@ -15,7 +15,7 @@ function App() {
         setTime((prevTime) => prevTime - 1);
       }, 1000);
     } else if (timer === 0){
-      setMessage('Contagem concluída!');
+      setMessage('Tempo Esgotado!!!');
     }
 
     return () => clearInterval(intervalId);
@@ -39,7 +39,7 @@ function App() {
               onChange={(e) => setInputValue(e.target.value)}
               />
             <button className="button" onClick={startTimer}>
-              Confirmar
+              Iniciar
             </button>
           </div>
         </>
